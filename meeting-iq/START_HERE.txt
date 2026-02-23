@@ -1,0 +1,47 @@
+═══════════════════════════════════════════════════════════════
+   MeetingIQ - Quick Start Instructions
+═══════════════════════════════════════════════════════════════
+
+TO RUN THE DASHBOARD ON LOCALHOST:
+
+1. Open PowerShell or Command Prompt in this folder
+
+2. Run these commands:
+
+   python -m venv venv
+   .\venv\Scripts\Activate.ps1
+   pip install streamlit pandas plotly opencv-python
+   streamlit run app/main.py
+
+3. Browser will open automatically at http://localhost:8501
+
+═══════════════════════════════════════════════════════════════
+
+OR USE THE BATCH FILE:
+
+   Double-click: run_dashboard.bat
+
+═══════════════════════════════════════════════════════════════
+
+WHAT YOU'LL SEE:
+
+✅ Dashboard with 5 pages:
+   - Main Overview
+   - Detailed Analysis
+   - Live Monitor
+   - Personality Profiles
+   - Network Graph
+   - Follow-up Automation
+
+✅ Works with sample data (no file upload needed!)
+
+✅ Upload your own video/audio files when ready
+
+═══════════════════════════════════════════════════════════════
+
+FOR DETAILED INSTRUCTIONS, SEE:
+   - QUICKSTART.md (simple step-by-step)
+   - README.md (full documentation)
+   - SETUP.md (detailed setup guide)
+
+═══════════════════════════════════════════════════════════════
